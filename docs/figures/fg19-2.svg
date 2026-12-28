@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="395" viewBox="0 0 660 395" role="img" aria-labelledby="title description">
+  <title id="title">主循环及其调用的子程序</title>
+  <desc id="description">一个带黑点起点的顺时针主循环，周围有六个小环，分列左右两侧。每个小环从主循环分出，再回到主循环；右侧引线标出子程序。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="9" markerHeight="9" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#1d5674"/>
+    </marker>
+  </defs>
+  <rect width="660" height="395" rx="16" fill="white"/>
+  <ellipse cx="280" cy="194" rx="92" ry="111" fill="#eaf3f8"/>
+  <g fill="none" stroke="#1d5674" stroke-width="2.6" stroke-linecap="round">
+    <path d="M280 83 C298 83 314 89 328 100 C355 119 372 154 372 194 C372 255 331 305 280 305 C229 305 188 255 188 194 C188 133 229 83 280 83"/>
+    <path d="M343 113 C344 91 360 72 377 69 C405 57 424 76 416 100 C405 128 367 140 343 113"/>
+    <path d="M371 201 C381 178 414 174 431 190 C453 211 430 236 407 235 C388 234 375 222 371 201"/>
+    <path d="M323 292 C341 278 370 298 375 320 C384 348 362 367 343 353 C327 342 317 314 323 292"/>
+    <path d="M233 290 C251 301 249 324 236 344 C217 368 188 359 188 336 C188 312 211 292 233 290"/>
+    <path d="M188 212 C187 232 168 247 144 247 C114 247 99 225 113 207 C132 184 173 189 188 212"/>
+    <path d="M211 120 C191 150 158 146 143 123 C122 89 147 72 171 82 C190 90 203 105 211 120"/>
+  </g>
+  <g fill="none" stroke="none" marker-end="url(#arrow)">
+    <path d="M314 90 L328 100"/>
+    <path d="M365 75 L377 69"/>
+    <path d="M422 183 L431 190"/>
+    <path d="M371 308 L375 320"/>
+    <path d="M244 333 L236 344"/>
+    <path d="M157 247 H144"/>
+    <path d="M152 134 L143 123"/>
+  </g>
+  <circle cx="280" cy="83" r="5" fill="#17273b"/>
+  <path d="M415 125 L488 151 M435 177 L488 157" fill="none" stroke="#526074" stroke-width="1.5"/>
+  <g font-family="system-ui, Microsoft YaHei, PingFang SC, sans-serif" fill="#17273b" font-size="22" font-weight="650">
+    <text x="280" y="202" text-anchor="middle">主循环</text>
+    <text x="500" y="162">子程序</text>
+  </g>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="338" viewBox="0 0 660 338" role="img" aria-labelledby="title description">
+  <title id="title">用时钟区分架构、实现设计和实际制成</title>
+  <desc id="description">架构规定用户怎么读时、上发条；实现设计决定采用哪种动力和走时机构；实际制成把选定的机构做成零件并装配起来。</desc>
+  <defs>
+    <style>
+      text { font-family: system-ui, "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif; }
+      .heading { fill: #17273b; font-size: 23px; font-weight: 700; }
+      .question { fill: #1d5674; font-size: 19px; font-weight: 650; }
+      .detail { fill: #334155; font-size: 19px; }
+      .card { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.5; }
+    </style>
+  </defs>
+  <rect width="660" height="338" rx="16" fill="white"/>
+
+  <rect x="20" y="20" width="620" height="90" rx="12" fill="#eaf3f8" stroke="#6492ac" stroke-width="1.5"/>
+  <rect class="card" x="20" y="124" width="620" height="90" rx="12"/>
+  <rect class="card" x="20" y="228" width="620" height="90" rx="12"/>
+
+  <path d="M210 35V95 M210 139V199 M210 243V303" stroke="#cbd5e1" stroke-width="1.5"/>
+  <g>
+    <text class="heading" x="40" y="56">架构</text>
+    <text class="question" x="40" y="85">用户怎么用？</text>
+    <text class="detail" x="230" y="56">看表盘和指针读出时间，</text>
+    <text class="detail" x="230" y="85">转动旋钮上发条。</text>
+
+    <text class="heading" x="40" y="160">实现设计</text>
+    <text class="question" x="40" y="189">内部怎么运作？</text>
+    <text class="detail" x="230" y="160">决定怎样提供动力、带动指针，</text>
+    <text class="detail" x="230" y="189">以及怎样让指针走得准。</text>
+
+    <text class="heading" x="40" y="264">实际制成</text>
+    <text class="question" x="40" y="293">东西怎么做出来？</text>
+    <text class="detail" x="230" y="264">按选定的方案把零件造出来，</text>
+    <text class="detail" x="230" y="293">再装配、调校成一座钟。</text>
+  </g>
+</svg>

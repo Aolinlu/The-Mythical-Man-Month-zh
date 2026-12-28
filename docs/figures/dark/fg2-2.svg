@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="294" viewBox="0 0 660 294" role="img" aria-labelledby="title description">
+  <title id="title">任务不能并行</title>
+  <desc id="description">横轴是人数，纵轴是工期。加人不改变工期。</desc>
+  <rect width="660" height="294" rx="16" fill="#1a3339"/>
+  <g font-family="system-ui, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+  <text x="66" y="39" font-size="20" fill="#edf4ef" text-anchor="start" font-weight="600">工期（月）</text>
+  <text x="638" y="277" font-size="20" fill="#edf4ef" text-anchor="end" font-weight="600">人数（人）</text>
+  <path d="M80 62 V251 H620 M75 69 L80 62 L85 69 M613 246 L620 251 L613 256" fill="none" stroke="#91aaa5" stroke-width="2" stroke-linecap="round"/>
+  <path d="M80 94 H87" fill="none" stroke="#91aaa5" stroke-width="1" stroke-linecap="round"/>
+  <path d="M80 133 H87" fill="none" stroke="#91aaa5" stroke-width="1" stroke-linecap="round"/>
+  <path d="M80 172 H87" fill="none" stroke="#91aaa5" stroke-width="1" stroke-linecap="round"/>
+  <path d="M80 211 H87" fill="none" stroke="#91aaa5" stroke-width="1" stroke-linecap="round"/>
+  <path d="M80 250 H87" fill="none" stroke="#91aaa5" stroke-width="1" stroke-linecap="round"/>
+  <path d="M121 244 V251" fill="none" stroke="#91aaa5" stroke-width="1" stroke-linecap="round"/>
+  <path d="M189 244 V251" fill="none" stroke="#91aaa5" stroke-width="1" stroke-linecap="round"/>
+  <path d="M257 244 V251" fill="none" stroke="#91aaa5" stroke-width="1" stroke-linecap="round"/>
+  <path d="M325 244 V251" fill="none" stroke="#91aaa5" stroke-width="1" stroke-linecap="round"/>
+  <path d="M393 244 V251" fill="none" stroke="#91aaa5" stroke-width="1" stroke-linecap="round"/>
+  <path d="M461 244 V251" fill="none" stroke="#91aaa5" stroke-width="1" stroke-linecap="round"/>
+  <path d="M529 244 V251" fill="none" stroke="#91aaa5" stroke-width="1" stroke-linecap="round"/>
+  <path d="M597 244 V251" fill="none" stroke="#91aaa5" stroke-width="1" stroke-linecap="round"/>
+  <path d="M118 138 H598" fill="none" stroke="#8ccbc2" stroke-width="3.5" stroke-linecap="round"/>
+  <text x="310" y="117" font-size="19" fill="#8ccbc2" text-anchor="start" font-weight="650">加人不改变工期</text>
+  <text x="80" y="277" font-size="16" fill="#b4c5c0" text-anchor="start" font-weight="400">示意图 · 无数值刻度</text>
+  </g>
+</svg>

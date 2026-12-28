@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="467" viewBox="0 0 660 467" role="img" aria-labelledby="title description">
+  <title id="title">十人编程团队怎么沟通</title>
+  <desc id="description">主刀与副手紧密协作；程序档案员、工具工程师、测试人员和语言专家接在两人共用的沟通线上。主刀另与行政管理员和编辑沟通，两人各有一名秘书。</desc>
+  <defs>
+    <style>
+      text { font-family: system-ui, "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif; text-anchor: middle; }
+      .card { fill: #1a3339; stroke: #3f5a60; stroke-width: 1.5; }
+      .role { fill: #edf4ef; font-size: 22px; font-weight: 650; }
+      .detail { fill: #b4c5c0; font-size: 17px; }
+      .link { fill: none; stroke: #67788a; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+      .close { stroke: #8ccbc2; stroke-width: 4; stroke-linecap: round; }
+    </style>
+  </defs>
+  <rect width="660" height="467" rx="16" fill="#1a3339"/>
+
+  <path class="link" d="M102 97 V135 H122 V161 M194 97 V135 H330 V161 M122 215 V247 M330 215 V247"/>
+  <path class="link" d="M367 56 V117 H434 V392 H452 M434 188 H452 M434 256 H452 M434 324 H452"/>
+  <line class="close" x1="266" y1="56" x2="394" y2="56"/>
+  <circle cx="367" cy="56" r="4" fill="#8ccbc2"/>
+  <text x="330" y="44" class="detail">紧密协作</text>
+
+  <rect x="36" y="19" width="230" height="78" rx="12" fill="#25434a" stroke="#86c7ca" stroke-width="1.5"/>
+  <rect x="394" y="19" width="230" height="78" rx="12" fill="#25434a" stroke="#86c7ca" stroke-width="1.5"/>
+  <text class="role" x="151" y="50">主刀（首席程序员）</text>
+  <text class="detail" x="151" y="78">负责整体设计，作最终决定</text>
+  <text class="role" x="509" y="50">副手</text>
+  <text class="detail" x="509" y="78">熟悉全局，评议方案，能接手</text>
+
+  <rect class="card" x="36" y="161" width="172" height="54" rx="9"/>
+  <rect class="card" x="244" y="161" width="172" height="54" rx="9"/>
+  <rect class="card" x="452" y="161" width="172" height="54" rx="9"/>
+  <rect class="card" x="452" y="229" width="172" height="54" rx="9"/>
+  <rect class="card" x="452" y="297" width="172" height="54" rx="9"/>
+  <rect class="card" x="452" y="365" width="172" height="54" rx="9"/>
+  <rect class="card" x="36" y="247" width="172" height="54" rx="9"/>
+  <rect class="card" x="244" y="247" width="172" height="54" rx="9"/>
+
+  <text class="role" x="122" y="196">行政管理员</text>
+  <text class="role" x="330" y="196">编辑</text>
+  <text class="role" x="538" y="196">程序档案员</text>
+  <text class="role" x="538" y="264">工具工程师</text>
+  <text class="role" x="538" y="332">测试人员</text>
+  <text class="role" x="538" y="400">语言专家</text>
+  <text class="role" x="122" y="282">秘书</text>
+  <text class="role" x="330" y="282">秘书</text>
+
+  <text class="detail" x="330" y="448">右侧四个岗位接入主刀与副手共用的沟通线</text>
+</svg>

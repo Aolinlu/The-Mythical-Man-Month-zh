@@ -1,0 +1,234 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1371" height="1066" viewBox="0 0 1371 1066" role="img" aria-labelledby="title description">
+  <title id="title">System/360 项目里程碑报告摘录</title>
+  <desc id="description">截至 1965 年 2 月 1 日，按 E、F、H 三个设计级别列出语言处理程序和服务程序。表中保留了原报告所列里程碑的日期、状态和空白项。</desc>
+  <rect width="1371" height="1066" rx="16" fill="#1a3339"/>
+  <g font-family="system-ui, Microsoft YaHei, PingFang SC, sans-serif" font-size="16" font-variant-numeric="tabular-nums" fill="#edf4ef">
+    <text x="30" y="40" font-size="26" font-weight="700">System/360 进展汇总</text>
+    <text x="30" y="70" font-size="19">OS/360 语言处理程序与服务程序 · 截至 1965 年 2 月 1 日</text>
+    <text x="30" y="100" fill="#b4c5c0">A = 批准　　C = 完成　　* = 修订后的计划日期　　NE = 尚未确定</text>
+    <rect x="20" y="119" width="1331" height="73" rx="9" fill="#25434a"/>
+    <text x="30" y="140" font-weight="650">项目</text>
+    <text x="151" y="140" font-weight="650">地点</text>
+    <text x="272" y="140" font-weight="650">承诺</text>
+    <text x="272" y="160" font-weight="650">宣布</text>
+    <text x="272" y="180" font-weight="650">发布</text>
+    <text x="393" y="140" font-weight="650">目标</text>
+    <text x="393" y="160" font-weight="650">可用</text>
+    <text x="393" y="180" font-weight="650">批准</text>
+    <text x="514" y="140" font-weight="650">规格</text>
+    <text x="514" y="160" font-weight="650">可用</text>
+    <text x="514" y="180" font-weight="650">批准</text>
+    <text x="635" y="140" font-weight="650">手册（SLR）</text>
+    <text x="635" y="160" font-weight="650">可用</text>
+    <text x="635" y="180" font-weight="650">批准</text>
+    <text x="756" y="140" font-weight="650">Alpha 测试</text>
+    <text x="756" y="160" font-weight="650">进入</text>
+    <text x="756" y="180" font-weight="650">退出</text>
+    <text x="877" y="140" font-weight="650">构件测试</text>
+    <text x="877" y="160" font-weight="650">开始</text>
+    <text x="877" y="180" font-weight="650">完成</text>
+    <text x="998" y="140" font-weight="650">系统测试</text>
+    <text x="998" y="160" font-weight="650">开始</text>
+    <text x="998" y="180" font-weight="650">完成</text>
+    <text x="1119" y="140" font-weight="650">公告</text>
+    <text x="1119" y="160" font-weight="650">可用</text>
+    <text x="1119" y="180" font-weight="650">批准</text>
+    <text x="1240" y="140" font-weight="650">Beta 测试</text>
+    <text x="1240" y="160" font-weight="650">进入</text>
+    <text x="1240" y="180" font-weight="650">退出</text>
+    <text x="30" y="216" font-size="18" font-weight="700">操作系统</text>
+    <rect x="20" y="230" width="1331" height="32" rx="6" fill="#203b41"/>
+    <text x="30" y="252" fill="#8ccbc2" font-weight="650">12K 设计级别（E）</text>
+    <text x="30" y="281">汇编</text>
+    <text x="151" y="281">San Jose</text>
+    <text x="272" y="281">04/--/4 C</text>
+    <text x="272" y="299">12/31/5</text>
+    <text x="393" y="281">10/28/4 C</text>
+    <text x="514" y="281">10/13/4 C</text>
+    <text x="514" y="299">01/11/5</text>
+    <text x="635" y="281">11/13/4 C</text>
+    <text x="635" y="299">11/18/4 A</text>
+    <text x="756" y="281">01/15/5 C</text>
+    <text x="756" y="299">02/22/5</text>
+    <text x="1240" y="281">09/01/5</text>
+    <text x="1240" y="299">11/30/5</text>
+    <path d="M20 307 H1351" stroke="#2b464c"/>
+    <text x="30" y="326">FORTRAN</text>
+    <text x="151" y="326">POK</text>
+    <text x="272" y="326">04/--/4 C</text>
+    <text x="272" y="344">12/31/5</text>
+    <text x="393" y="326">10/28/4 C</text>
+    <text x="514" y="326">10/21/4 C</text>
+    <text x="514" y="344">01/22/5</text>
+    <text x="635" y="326">12/17/4 C</text>
+    <text x="635" y="344">12/19/4 A</text>
+    <text x="756" y="326">01/15/5 C</text>
+    <text x="756" y="344">02/22/5</text>
+    <text x="1240" y="326">09/01/5</text>
+    <text x="1240" y="344">11/30/5</text>
+    <path d="M20 352 H1351" stroke="#2b464c"/>
+    <text x="30" y="371">COBOL</text>
+    <text x="151" y="371">Endicott</text>
+    <text x="272" y="371">04/--/4 C</text>
+    <text x="272" y="389">12/31/5</text>
+    <text x="393" y="371">10/28/4 C</text>
+    <text x="514" y="371">10/15/4 C</text>
+    <text x="514" y="389">01/20/5 A</text>
+    <text x="635" y="371">11/17/4 C</text>
+    <text x="635" y="389">12/08/4 A</text>
+    <text x="756" y="371">01/15/5 C</text>
+    <text x="756" y="389">02/22/5</text>
+    <text x="1240" y="371">09/01/5</text>
+    <text x="1240" y="389">11/30/5</text>
+    <path d="M20 397 H1351" stroke="#2b464c"/>
+    <text x="30" y="416">RPG</text>
+    <text x="151" y="416">San Jose</text>
+    <text x="272" y="416">04/--/4 C</text>
+    <text x="272" y="434">12/31/5</text>
+    <text x="393" y="416">10/28/4 C</text>
+    <text x="514" y="416">09/30/4 C</text>
+    <text x="514" y="434">01/05/5 A</text>
+    <text x="635" y="416">12/02/4 C</text>
+    <text x="635" y="434">01/18/5 A</text>
+    <text x="756" y="416">01/15/5 C</text>
+    <text x="756" y="434">02/22/5</text>
+    <text x="1240" y="416">09/01/5</text>
+    <text x="1240" y="434">11/30/5</text>
+    <path d="M20 442 H1351" stroke="#2b464c"/>
+    <text x="30" y="461">实用程序</text>
+    <text x="151" y="461">Time/Life</text>
+    <text x="272" y="461">04/--/4 C</text>
+    <text x="272" y="479">12/31/5</text>
+    <text x="393" y="461">06/24/4 C</text>
+    <text x="635" y="461">11/20/4 C</text>
+    <text x="635" y="479">11/30/4 A</text>
+    <text x="1240" y="461">09/01/5</text>
+    <text x="1240" y="479">11/30/5</text>
+    <path d="M20 487 H1351" stroke="#2b464c"/>
+    <text x="30" y="506">排序 1</text>
+    <text x="151" y="506">POK</text>
+    <text x="272" y="506">04/--/4 C</text>
+    <text x="272" y="524">12/31/5</text>
+    <text x="393" y="506">10/28/4 C</text>
+    <text x="514" y="506">10/19/4 C</text>
+    <text x="514" y="524">01/11/5</text>
+    <text x="635" y="506">11/12/4 C</text>
+    <text x="635" y="524">11/30/4 A</text>
+    <text x="756" y="506">01/15/5 C</text>
+    <text x="756" y="524">03/22/5</text>
+    <text x="1240" y="506">09/01/5</text>
+    <text x="1240" y="524">11/30/5</text>
+    <path d="M20 532 H1351" stroke="#2b464c"/>
+    <text x="30" y="551">排序 2</text>
+    <text x="151" y="551">POK</text>
+    <text x="272" y="551">04/--/4 C</text>
+    <text x="272" y="569">06/30/6</text>
+    <text x="393" y="551">10/28/4 C</text>
+    <text x="514" y="551">10/19/4 C</text>
+    <text x="514" y="569">01/11/5</text>
+    <text x="635" y="551">11/12/4 C</text>
+    <text x="635" y="569">11/30/4 A</text>
+    <text x="756" y="551">01/15/5 C</text>
+    <text x="756" y="569">03/22/5</text>
+    <text x="1240" y="551">03/01/6</text>
+    <text x="1240" y="569">05/30/6</text>
+    <path d="M20 577 H1351" stroke="#2b464c"/>
+    <rect x="20" y="577" width="1331" height="32" rx="6" fill="#203b41"/>
+    <text x="30" y="599" fill="#8ccbc2" font-weight="650">44K 设计级别（F）</text>
+    <text x="30" y="628">汇编</text>
+    <text x="151" y="628">San Jose</text>
+    <text x="272" y="628">04/--/4 C</text>
+    <text x="272" y="646">12/31/5</text>
+    <text x="393" y="628">10/28/4 C</text>
+    <text x="514" y="628">10/13/4 C</text>
+    <text x="514" y="646">01/11/5</text>
+    <text x="635" y="628">11/13/4 C</text>
+    <text x="635" y="646">11/18/4 A</text>
+    <text x="756" y="628">02/15/5</text>
+    <text x="756" y="646">03/22/5</text>
+    <text x="1240" y="628">09/01/5</text>
+    <text x="1240" y="646">11/30/5</text>
+    <path d="M20 654 H1351" stroke="#2b464c"/>
+    <text x="30" y="673">COBOL</text>
+    <text x="151" y="673">Time/Life</text>
+    <text x="272" y="673">04/--/4 C</text>
+    <text x="272" y="691">06/30/6</text>
+    <text x="393" y="673">10/28/4 C</text>
+    <text x="514" y="673">10/15/4 C</text>
+    <text x="514" y="691">01/20/5 A</text>
+    <text x="635" y="673">11/17/4 C</text>
+    <text x="635" y="691">12/08/4 A</text>
+    <text x="756" y="673">02/15/5</text>
+    <text x="756" y="691">03/22/5</text>
+    <text x="1240" y="673">03/01/6</text>
+    <text x="1240" y="691">05/30/6</text>
+    <path d="M20 699 H1351" stroke="#2b464c"/>
+    <text x="30" y="718">NPL</text>
+    <text x="151" y="718">Hursley</text>
+    <text x="272" y="718">04/--/4 C</text>
+    <text x="272" y="736">03/31/6</text>
+    <text x="393" y="718">10/28/4 C</text>
+    <path d="M20 744 H1351" stroke="#2b464c"/>
+    <text x="30" y="763">2250</text>
+    <text x="151" y="763">Kingston</text>
+    <text x="272" y="763">03/30/4 C</text>
+    <text x="272" y="781">03/31/6</text>
+    <text x="393" y="763">11/05/4 C</text>
+    <text x="514" y="763">12/08/4 C</text>
+    <text x="514" y="781">01/04/5</text>
+    <text x="635" y="763">01/12/5 C</text>
+    <text x="635" y="781">01/29/5</text>
+    <text x="756" y="763">01/04/5 C</text>
+    <text x="756" y="781">01/29/5</text>
+    <text x="1240" y="763">01/03/6</text>
+    <text x="1240" y="781">NE</text>
+    <path d="M20 789 H1351" stroke="#2b464c"/>
+    <text x="30" y="808">2280</text>
+    <text x="151" y="808">Kingston</text>
+    <text x="272" y="808">06/30/4 C</text>
+    <text x="272" y="826">09/30/6</text>
+    <text x="393" y="808">11/05/4 C</text>
+    <text x="756" y="808">04/01/5</text>
+    <text x="756" y="826">04/30/5</text>
+    <text x="1240" y="808">01/28/6</text>
+    <text x="1240" y="826">NE</text>
+    <path d="M20 834 H1351" stroke="#2b464c"/>
+    <rect x="20" y="834" width="1331" height="32" rx="6" fill="#203b41"/>
+    <text x="30" y="856" fill="#8ccbc2" font-weight="650">200K 设计级别（H）</text>
+    <text x="30" y="885">汇编</text>
+    <text x="151" y="885">Time/Life</text>
+    <text x="393" y="885">10/28/4 C</text>
+    <path d="M20 911 H1351" stroke="#2b464c"/>
+    <text x="30" y="930">FORTRAN</text>
+    <text x="151" y="930">POK</text>
+    <text x="272" y="930">04/--/4 C</text>
+    <text x="272" y="948">06/30/6</text>
+    <text x="393" y="930">10/28/4 C</text>
+    <text x="514" y="930">10/16/4 C</text>
+    <text x="514" y="948">01/11/5</text>
+    <text x="635" y="930">11/11/4 C</text>
+    <text x="635" y="948">12/10/4 A</text>
+    <text x="756" y="930">02/15/5</text>
+    <text x="756" y="948">03/22/5</text>
+    <text x="1240" y="930">03/01/6</text>
+    <text x="1240" y="948">05/30/6</text>
+    <path d="M20 956 H1351" stroke="#2b464c"/>
+    <text x="30" y="975">NPL</text>
+    <text x="151" y="975">Hursley</text>
+    <text x="272" y="975">04/--/4 C</text>
+    <text x="272" y="993">03/31/7</text>
+    <text x="393" y="975">10/28/4 C</text>
+    <text x="756" y="975">07/--/5</text>
+    <text x="1240" y="975">01/--/7</text>
+    <path d="M20 1001 H1351" stroke="#2b464c"/>
+    <text x="30" y="1020">NPL H</text>
+    <text x="151" y="1020">POK</text>
+    <text x="272" y="1020">04/--/4 C</text>
+    <text x="393" y="1020">03/30/4 C</text>
+    <text x="756" y="1020">02/01/5</text>
+    <text x="756" y="1038">04/01/5</text>
+    <text x="1240" y="1020">10/15/5</text>
+    <text x="1240" y="1038">12/15/5</text>
+    <path d="M20 1046 H1351" stroke="#2b464c"/>
+  </g>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="386" viewBox="0 0 660 386" role="img" aria-labelledby="title description">
+  <title id="title">IBM 的管理与技术两条晋升路线</title>
+  <desc id="description">最下面的资深助理程序员向上分成两条路线。管理线逐级为项目程序员、开发程序员、资深程序员。技术线逐级为专职程序员、顾问程序员、资深程序员。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#526074"/>
+    </marker>
+  </defs>
+  <rect width="660" height="386" rx="16" fill="white"/>
+  <g fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5">
+    <rect x="44" y="56" width="226" height="46" rx="10"/>
+    <rect x="44" y="129" width="226" height="46" rx="10"/>
+    <rect x="44" y="202" width="226" height="46" rx="10"/>
+    <rect x="390" y="56" width="226" height="46" rx="10"/>
+    <rect x="390" y="129" width="226" height="46" rx="10"/>
+    <rect x="390" y="202" width="226" height="46" rx="10"/>
+    <rect x="206" y="315" width="248" height="48" rx="10" fill="#eaf3f8"/>
+  </g>
+  <g fill="none" stroke="#526074" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M157 196 V181"/>
+    <path d="M157 123 V108"/>
+    <path d="M503 196 V181"/>
+    <path d="M503 123 V108"/>
+    <path d="M330 307 L167 255"/>
+    <path d="M330 307 L493 255"/>
+  </g>
+  <g font-family="system-ui, Microsoft YaHei, PingFang SC, sans-serif" font-size="21" text-anchor="middle" fill="#17273b">
+    <g fill="#1d5674" font-weight="650">
+      <text x="157" y="35">管理线</text>
+      <text x="503" y="35">技术线</text>
+    </g>
+    <text x="157" y="86">资深程序员</text>
+    <text x="157" y="159">开发程序员</text>
+    <text x="157" y="232">项目程序员</text>
+    <text x="503" y="86">资深程序员</text>
+    <text x="503" y="159">顾问程序员</text>
+    <text x="503" y="232">专职程序员</text>
+    <text x="330" y="346">资深助理程序员</text>
+  </g>
+</svg>
