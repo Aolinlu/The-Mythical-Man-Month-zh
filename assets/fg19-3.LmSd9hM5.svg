@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="448" viewBox="0 0 660 448" role="img" aria-labelledby="title description">
+  <title id="title">相关产品的家族树</title>
+  <desc id="description">基础产品连到内部版本，内部版本分为修改功能、第二代、移植到新平台。修改功能分为两个未命名的后续版本，第二代没有后续节点，移植到新平台经一个未命名的中间版本再分成两个后续版本。</desc>
+  <rect width="660" height="448" rx="16" fill="white"/>
+  <path d="M330 76 V107 M330 157 V213 M118 213 V186 H542 V213 M118 263 V309 H65 V334 M118 309 H171 V334 M542 263 V285 M542 323 V357 H489 V382 M542 357 H595 V382" fill="none" stroke="#526074" stroke-width="2"/>
+  <g fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5">
+    <rect x="251" y="26" width="158" height="50" rx="10" fill="#eaf3f8"/>
+    <rect x="251" y="107" width="158" height="50" rx="10"/>
+    <rect x="39" y="213" width="158" height="50" rx="10"/>
+    <rect x="251" y="213" width="158" height="50" rx="10"/>
+    <rect x="463" y="213" width="158" height="50" rx="10"/>
+    <rect x="27" y="334" width="76" height="38" rx="8"/>
+    <rect x="133" y="334" width="76" height="38" rx="8"/>
+    <rect x="504" y="285" width="76" height="38" rx="8"/>
+    <rect x="451" y="382" width="76" height="38" rx="8"/>
+    <rect x="557" y="382" width="76" height="38" rx="8"/>
+  </g>
+  <g font-family="system-ui, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="650" text-anchor="middle" fill="#17273b">
+    <text x="330" y="58">基础产品</text>
+    <text x="330" y="139">内部版本</text>
+    <text x="118" y="245">修改功能</text>
+    <text x="330" y="245">第二代</text>
+    <text x="542" y="245">移植到新平台</text>
+  </g>
+</svg>

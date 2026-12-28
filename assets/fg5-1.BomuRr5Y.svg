@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="336" viewBox="0 0 660 336" role="img" aria-labelledby="title description">
+  <title id="title">设计师做第一、第二、第三个系统时的典型轨迹</title>
+  <desc id="description">第一个系统谨慎而简洁，攒下的点子留到第二个系统上全部堆上去，造成过度设计；做到第三个系统，历次经验互相印证，才分得清普遍规律与特例。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" markerWidth="5" markerHeight="5" refX="7" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#526074"/>
+    </marker>
+    <style>
+      text { font-family: system-ui, "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif; }
+      .heading { fill: #17273b; font-size: 23px; font-weight: 700; }
+      .question { fill: #1d5674; font-size: 19px; font-weight: 650; }
+      .detail { fill: #334155; font-size: 18px; }
+      .card { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.5; }
+      .warn { fill: #fdf0e7; stroke: #c4703f; stroke-width: 1.5; }
+      .route { stroke: #526074; stroke-width: 2.5; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect width="660" height="336" rx="16" fill="white"/>
+
+  <rect class="card" x="20" y="22" width="196" height="150" rx="12"/>
+  <rect class="warn" x="232" y="22" width="196" height="150" rx="12"/>
+  <rect class="card" x="444" y="22" width="196" height="150" rx="12"/>
+
+  <g text-anchor="middle">
+    <text class="heading" x="118" y="58">第一个系统</text>
+    <text class="question" x="118" y="86">谨慎、简洁</text>
+    <text class="detail" x="118" y="116">知道自己不太懂，</text>
+    <text class="detail" x="118" y="140">点子收进「下次」的抽屉</text>
+
+    <text class="heading" x="330" y="58">第二个系统</text>
+    <text class="question" x="330" y="86">最危险：过度设计</text>
+    <text class="detail" x="330" y="116">抽屉里的点子</text>
+    <text class="detail" x="330" y="140">全部堆上去</text>
+
+    <text class="heading" x="542" y="58">第三个及以后</text>
+    <text class="question" x="542" y="86">经验互相印证</text>
+    <text class="detail" x="542" y="116">哪些是普遍规律，</text>
+    <text class="detail" x="542" y="140">哪些只是特例</text>
+  </g>
+
+  <path class="route" d="M212 97H226"/>
+  <path class="route" d="M424 97H438"/>
+
+  <rect class="card" x="20" y="208" width="620" height="106" rx="12"/>
+  <g text-anchor="middle">
+    <text class="question" x="330" y="243">解药：给每个功能标价</text>
+    <text class="detail" x="330" y="272">功能 x 最多值 m 字节内存、每次调用 n 微秒</text>
+    <text class="detail" x="330" y="296">取舍时有依据，实现时是所有人的警戒线</text>
+  </g>
+</svg>

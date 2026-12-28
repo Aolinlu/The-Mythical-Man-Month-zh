@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="220" viewBox="0 0 660 220" role="img" aria-labelledby="title description">
+  <title id="title">批处理与交互式编程的生产率对比</title>
+  <desc id="description">表中列出 ESS 主程序和三项支持程序的规模、编程方式及每人年的指令数。360 支持程序的交互式与批处理记录分别为每人年 8000 和 4000 条指令。</desc>
+  <rect width="660" height="220" rx="16" fill="white"/>
+  <g font-family="system-ui, Microsoft YaHei, PingFang SC, sans-serif" fill="#17273b">
+    <rect x="16" y="14" width="628" height="42" rx="9" fill="#e3eff6"/>
+    <g font-size="17" font-weight="600">
+      <text x="32" y="42" text-anchor="start">程序</text>
+      <text x="299" y="42" text-anchor="middle">规模</text>
+      <text x="412" y="42" text-anchor="middle">编程方式</text>
+      <text x="555" y="42" text-anchor="middle">指令数/人年</text>
+    </g>
+    <g font-size="17" font-weight="400">
+      <text x="32" y="81" text-anchor="start">ESS 主程序</text>
+      <text x="299" y="81" text-anchor="middle">800,000</text>
+      <text x="412" y="81" text-anchor="middle">批处理（B）</text>
+      <text x="555" y="81" text-anchor="middle">500–1000</text>
+    </g>
+    <path d="M16 94 H644" stroke="#dae2e9"/>
+    <g font-size="17" font-weight="400">
+      <text x="32" y="120" text-anchor="start">7094 ESS 支持程序</text>
+      <text x="299" y="120" text-anchor="middle">120,000</text>
+      <text x="412" y="120" text-anchor="middle">批处理（B）</text>
+      <text x="555" y="120" text-anchor="middle">2100–3400</text>
+    </g>
+    <path d="M16 133 H644" stroke="#dae2e9"/>
+    <g font-size="17" font-weight="400">
+      <text x="32" y="159" text-anchor="start">360 ESS 支持程序</text>
+      <text x="299" y="159" text-anchor="middle">32,000</text>
+      <text x="412" y="159" text-anchor="middle">交互式（C）</text>
+      <text x="555" y="159" text-anchor="middle">8000</text>
+    </g>
+    <path d="M16 172 H644" stroke="#dae2e9"/>
+    <g font-size="17" font-weight="400">
+      <text x="32" y="198" text-anchor="start">360 ESS 支持程序</text>
+      <text x="299" y="198" text-anchor="middle">8,300</text>
+      <text x="412" y="198" text-anchor="middle">批处理（B）</text>
+      <text x="555" y="198" text-anchor="middle">4000</text>
+    </g>
+  </g>
+</svg>

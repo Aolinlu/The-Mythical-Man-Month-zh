@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="244" viewBox="0 0 660 244" role="img" aria-labelledby="title description">
+  <title id="title">销量预测、成本估算与价格的循环</title>
+  <desc id="description">上方左边是销量预测，右边是成本估算，下方是价格。箭头由销量预测指向成本估算，由成本估算指向价格，再由价格指回销量预测。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#91aaa5"/>
+    </marker>
+  </defs>
+  <rect width="660" height="244" rx="16" fill="#1a3339"/>
+  <g fill="none" stroke="#91aaa5" stroke-width="2.5" marker-end="url(#arrow)">
+    <path d="M248 66 H410"/>
+    <path d="M483 101 L390 155"/>
+    <path d="M270 155 L177 101"/>
+  </g>
+  <g stroke="#3f5a60" stroke-width="1.5">
+    <rect x="62" y="38" width="176" height="56" rx="12" fill="#25434a"/>
+    <rect x="422" y="38" width="176" height="56" rx="12" fill="#1a3339"/>
+    <rect x="242" y="166" width="176" height="56" rx="12" fill="#1a3339"/>
+  </g>
+  <g font-family="system-ui, Microsoft YaHei, PingFang SC, sans-serif" font-size="23" font-weight="650" text-anchor="middle" fill="#edf4ef">
+    <text x="150" y="74" fill="#8ccbc2">销量预测</text>
+    <text x="510" y="74">成本估算</text>
+    <text x="330" y="202">价格</text>
+  </g>
+</svg>

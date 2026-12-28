@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="432" viewBox="0 0 660 432" role="img" aria-labelledby="title description">
+  <title id="title">程序如何发展为程序系统产品</title>
+  <desc id="description">以独立程序为成本基准。向下做产品化，得到程序产品；向右做系统集成，成为程序系统构件。任做一项至少需要三倍成本，两项都做则约需九倍。</desc>
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" markerWidth="5" markerHeight="5" refX="7" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#526074"/>
+    </marker>
+    <style>
+      text { font-family: system-ui, "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif; }
+      .card { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.5; }
+      .heading { fill: #17273b; font-size: 24px; font-weight: 700; }
+      .detail { fill: #334155; font-size: 20px; }
+      .cost { fill: #1d4e6c; font-size: 20px; font-weight: 700; }
+      .action { fill: #334155; font-size: 21px; font-weight: 600; }
+      .route { stroke: #526074; stroke-width: 2.5; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <rect width="660" height="432" rx="16" fill="#fff"/>
+
+  <rect class="card" x="20" y="20" width="208" height="140" rx="12"/>
+  <rect class="card" x="432" y="20" width="208" height="140" rx="12"/>
+  <rect class="card" x="20" y="244" width="208" height="140" rx="12"/>
+  <rect x="432" y="244" width="208" height="140" rx="12" fill="#eaf3f8" stroke="#6492ac" stroke-width="1.5"/>
+
+  <g text-anchor="middle">
+    <text class="heading" x="124" y="57">程序</text>
+    <text class="detail" x="124" y="88">作者可在开发环境</text>
+    <text class="detail" x="124" y="111">运行自己的程序</text>
+    <text class="cost" x="124" y="143">1 倍（基准）</text>
+
+    <text class="heading" x="536" y="57">程序系统构件</text>
+    <text class="detail" x="536" y="88">遵守接口与资源约束</text>
+    <text class="detail" x="536" y="111">与其他构件联调</text>
+    <text class="cost" x="536" y="143">至少 3 倍</text>
+
+    <text class="heading" x="124" y="281">程序产品</text>
+    <text class="detail" x="124" y="312">通用化与测试</text>
+    <text class="detail" x="124" y="335">文档与维护</text>
+    <text class="cost" x="124" y="367">至少 3 倍</text>
+
+    <text class="heading" x="536" y="281">程序系统产品</text>
+    <text class="detail" x="536" y="312">同时满足产品化</text>
+    <text class="detail" x="536" y="335">和系统集成的要求</text>
+    <text class="cost" x="536" y="367">约 9 倍</text>
+
+    <text class="action" x="330" y="78">系统集成</text>
+    <text class="action" x="330" y="302">系统集成</text>
+    <text x="330" y="413" fill="#475569" font-size="18">成本均与同功能的独立程序相比，为作者的经验估算</text>
+  </g>
+
+  <path class="route" d="M244 95H416"/>
+  <path class="route" d="M244 319H416"/>
+  <path class="route" d="M124 171V233"/>
+  <path class="route" d="M536 171V233"/>
+  <text class="action" x="141" y="210">产品化</text>
+  <text class="action" x="553" y="210">产品化</text>
+</svg>

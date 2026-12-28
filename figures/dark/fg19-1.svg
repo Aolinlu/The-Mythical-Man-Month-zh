@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="304" viewBox="0 0 660 304" role="img" aria-labelledby="title description">
+  <title id="title">软件开发的瀑布模型</title>
+  <desc id="description">五个阶段从左上到右下依次相连：计划、编码、构件测试、系统测试、现场支持。每支箭头都指向下一阶段。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#91aaa5"/>
+    </marker>
+  </defs>
+  <rect width="660" height="304" rx="16" fill="#1a3339"/>
+  <g fill="#1a3339" stroke="#3f5a60" stroke-width="1.5">
+    <rect x="20" y="20" width="113" height="46" rx="9" fill="#25434a"/>
+    <rect x="146" y="75" width="113" height="46" rx="9"/>
+    <rect x="272" y="130" width="113" height="46" rx="9"/>
+    <rect x="398" y="185" width="113" height="46" rx="9"/>
+    <rect x="524" y="240" width="113" height="46" rx="9"/>
+  </g>
+  <g fill="none" stroke="#91aaa5" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M134 43 C183 43 202 51 202 73"/>
+    <path d="M260 98 C309 98 328 106 328 128"/>
+    <path d="M386 153 C435 153 454 161 454 183"/>
+    <path d="M512 208 C561 208 580 216 580 238"/>
+  </g>
+  <g font-family="system-ui, Microsoft YaHei, PingFang SC, sans-serif" font-size="19" font-weight="650" text-anchor="middle" fill="#edf4ef">
+    <text x="76" y="50">计划</text>
+    <text x="202" y="105">编码</text>
+    <text x="328" y="160">构件测试</text>
+    <text x="454" y="215">系统测试</text>
+    <text x="580" y="270">现场支持</text>
+  </g>
+</svg>
