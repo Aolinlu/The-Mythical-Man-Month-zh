@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="1497" viewBox="0 0 1150 1497" role="img" aria-labelledby="title description">
+  <title id="title">一段自文档化的 PL/I 程序</title>
+  <desc id="description">排序子程序清单包含作业名、过程名、成段注释、符号说明、初始化和带标号的语句。右边的箭头标明控制流，圈号与正文的十二项技巧对应。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1 L9 5 L1 9" fill="none" stroke="#526074" stroke-width="1.6"/>
+    </marker>
+  </defs>
+  <rect width="1150" height="1497" rx="16" fill="white"/>
+  <g font-family="system-ui, Microsoft YaHei, PingFang SC, sans-serif">
+    <rect x="16" y="16" width="1118" height="1465" rx="12" fill="#f8fafc"/>
+    <text x="56" y="52" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">//QLT4 JOB ...</text>
+    <circle cx="33" cy="47" r="10" fill="#eaf3f8" stroke="#1d5674"/><text x="33" y="52" fill="#1d5674" font-size="13" text-anchor="middle">1</text>
+    <text x="56" y="80" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">QLTSRT7: PROCEDURE (V);</text>
+    <circle cx="33" cy="75" r="10" fill="#eaf3f8" stroke="#1d5674"/><text x="33" y="80" fill="#1d5674" font-size="13" text-anchor="middle">2</text>
+    <text x="56" y="106" fill="#475569" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">/*</text>
+    <text x="56" y="406" fill="#475569" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">*/</text>
+    <circle cx="33" cy="125" r="10" fill="#eaf3f8" stroke="#1d5674"/><text x="33" y="130" fill="#1d5674" font-size="13" text-anchor="middle">3</text>
+    <circle cx="33" cy="191" r="10" fill="#eaf3f8" stroke="#1d5674"/><text x="33" y="196" fill="#1d5674" font-size="13" text-anchor="middle">4</text>
+    <circle cx="33" cy="213" r="10" fill="#eaf3f8" stroke="#1d5674"/><text x="33" y="218" fill="#1d5674" font-size="13" text-anchor="middle">5</text>
+    <text x="79" y="130" fill="#475569" font-size="16" text-anchor="start">对作为向量 V 传入的 2500 个六字节字段排序。</text>
+    <text x="79" y="152" fill="#475569" font-size="16" text-anchor="start">本子程序独立编译，不是主过程，必须使用自动主存分配。</text>
+    <text x="79" y="196" fill="#475569" font-size="16" text-anchor="start">算法采用 Brooks 和 Iverson 的《自动数据处理》第 350 页程序 7.23，修改如下：</text>
+    <text x="79" y="218" fill="#475569" font-size="16" text-anchor="start">  步骤 2–12 按 M=2 简化；步骤 18 展开，显式给输出向量编下标。</text>
+    <text x="79" y="240" fill="#475569" font-size="16" text-anchor="start">  排序键是整个字段；全 0 表示负无穷，全 1 表示正无穷。</text>
+    <text x="79" y="262" fill="#475569" font-size="16" text-anchor="start">  本程序的语句标号对应于程序 7.23 的语句编号。</text>
+    <text x="79" y="284" fill="#475569" font-size="16" text-anchor="start">  IF-THEN-ELSE 结构需要重复几行。</text>
+    <text x="79" y="328" fill="#475569" font-size="16" text-anchor="start">要改变待排序向量的维数，必须改 T 的初始化；超过 4096 还得改 T 的大小。</text>
+    <text x="79" y="350" fill="#475569" font-size="16" text-anchor="start">更通用的版本会把 V 的维数做成参数。</text>
+    <text x="79" y="394" fill="#475569" font-size="16" text-anchor="start">传入的向量将被重新排好序的输出向量替换。</text>
+    <text x="56" y="449" fill="#475569" font-size="16" text-anchor="start">/* 符号说明（下标从 0 开始） */</text>
+    <circle cx="33" cy="444" r="10" fill="#eaf3f8" stroke="#1d5674"/><text x="33" y="449" fill="#1d5674" font-size="13" text-anchor="middle">6</text>
+    <text x="56" y="479" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">DECLARE</text>
+    <text x="56" y="499" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">  (H,</text>
+    <text x="415" y="499" fill="#475569" font-size="16" text-anchor="start">/* 初始化 T 用的下标 */</text>
+    <text x="56" y="519" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">   I,</text>
+    <text x="415" y="519" fill="#475569" font-size="16" text-anchor="start">/* 将被替换的项的下标 */</text>
+    <text x="56" y="539" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">   J,</text>
+    <text x="415" y="539" fill="#475569" font-size="16" text-anchor="start">/* 节点 I 的分支起始下标 */</text>
+    <text x="56" y="559" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">   K) BINARY FIXED,</text>
+    <text x="415" y="559" fill="#475569" font-size="16" text-anchor="start">/* 输出向量的下标 */</text>
+    <text x="56" y="599" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">  (MINF,</text>
+    <text x="415" y="599" fill="#475569" font-size="16" text-anchor="start">/* 负无穷 */</text>
+    <text x="56" y="619" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">   PINF) BIT (48),</text>
+    <text x="415" y="619" fill="#475569" font-size="16" text-anchor="start">/* 正无穷 */</text>
+    <text x="56" y="659" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">   V (*)    BIT (*),</text>
+    <text x="415" y="659" fill="#475569" font-size="16" text-anchor="start">/* 传入的待排序向量，排序后返回 */</text>
+    <text x="56" y="699" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">   T (0:8190) BIT (48);</text>
+    <text x="415" y="699" fill="#475569" font-size="16" text-anchor="start">/* 工作区：待排序的向量用正无穷补齐， */</text>
+    <text x="415" y="719" fill="#475569" font-size="16" text-anchor="start">/* 前面是用负无穷填满的较低各层。 */</text>
+    <text x="56" y="753" fill="#475569" font-size="16" text-anchor="start">/* 按需要初始化占位层、顶层和顶层中没有用到的部分。 */</text>
+    <circle cx="33" cy="778" r="10" fill="#eaf3f8" stroke="#1d5674"/><text x="33" y="783" fill="#1d5674" font-size="13" text-anchor="middle">7</text>
+    <text x="56" y="783" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">INIT: MINF= (48) &#x27;0&#x27;B;</text>
+    <text x="56" y="803" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">      PINF= (48) &#x27;1&#x27;B;</text>
+    <text x="56" y="843" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">      DO L=   0 TO 4094;  T(L) = MINF;       END;</text>
+    <text x="56" y="863" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">      DO L=   0 TO 2499;  T(L+4095) = V(L);  END;</text>
+    <text x="56" y="883" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">      DO L=6595 TO 8190;  T(L) = PINF;       END;</text>
+    <text x="56" y="920" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">K0:  K = -1;</text>
+    <text x="56" y="944" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">K1:  I = 0;</text>
+    <text x="56" y="968" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">K3:  J = 2*I+1;</text>
+    <text x="485" y="968" fill="#475569" font-size="16" text-anchor="start">/* 令 J 遍历节点 I 的分支 */</text>
+    <text x="56" y="992" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">K7:  IF T(J) &lt;= T(J+1)</text>
+    <text x="485" y="992" fill="#475569" font-size="16" text-anchor="start">/* 选较小的分支 */</text>
+    <text x="56" y="1016" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">       THEN</text>
+    <text x="56" y="1040" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">         DO;</text>
+    <text x="56" y="1064" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">K11:       T(I) = T(J);</text>
+    <text x="485" y="1064" fill="#475569" font-size="16" text-anchor="start">/* 替换 */</text>
+    <text x="56" y="1088" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">K13:       IF T(I) = PINF THEN GO TO K16;</text>
+    <text x="485" y="1088" fill="#475569" font-size="16" text-anchor="start">/* 遇到正无穷，替换结束 */</text>
+    <text x="56" y="1112" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">K12:       I = J;</text>
+    <text x="485" y="1112" fill="#475569" font-size="16" text-anchor="start">/* 设置上一层的下标 */</text>
+    <text x="56" y="1136" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">         END;</text>
+    <text x="56" y="1160" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">       ELSE</text>
+    <text x="56" y="1184" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">         DO;</text>
+    <text x="56" y="1208" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">K11A:      T(I) = T(J+1);</text>
+    <text x="56" y="1232" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">K13A:      IF T(I) = PINF THEN GO TO K16;</text>
+    <text x="56" y="1256" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">K12A:      I = J+1;</text>
+    <text x="56" y="1280" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">         END;</text>
+    <text x="56" y="1304" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">K14: IF 2*I &lt; 8191 THEN GO TO K3;</text>
+    <text x="485" y="1304" fill="#475569" font-size="16" text-anchor="start">/* 还没到顶层就回跳 */</text>
+    <text x="56" y="1328" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">K15: T(I) = PINF;</text>
+    <text x="485" y="1328" fill="#475569" font-size="16" text-anchor="start">/* 到了顶层，就用正无穷填上 */</text>
+    <text x="56" y="1352" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">K16: IF T(0) = PINF THEN RETURN;</text>
+    <text x="485" y="1352" fill="#475569" font-size="16" text-anchor="start">/* 检查排序是否结束 */</text>
+    <text x="56" y="1376" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">K17: IF T(0) = MINF THEN GO TO K1;</text>
+    <text x="485" y="1376" fill="#475569" font-size="16" text-anchor="start">/* 排除开始填入的占位值 */</text>
+    <text x="56" y="1400" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">K18: K = K+1;</text>
+    <text x="485" y="1400" fill="#475569" font-size="16" text-anchor="start">/* 存储下标加一 */</text>
+    <text x="56" y="1424" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">     V(K) = T(0);  GO TO K1;</text>
+    <text x="485" y="1424" fill="#475569" font-size="16" text-anchor="start">/* 存入输出项 */</text>
+    <text x="56" y="1448" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">END QLTSRT7;</text>
+    <circle cx="33" cy="915" r="10" fill="#eaf3f8" stroke="#1d5674"/><text x="33" y="920" fill="#1d5674" font-size="13" text-anchor="middle">8</text>
+    <circle cx="131" cy="1035" r="10" fill="#eaf3f8" stroke="#1d5674"/><text x="131" y="1040" fill="#1d5674" font-size="13" text-anchor="middle">9</text>
+    <circle cx="1046" cy="913" r="10" fill="#eaf3f8" stroke="#1d5674"/><text x="1046" y="918" fill="#1d5674" font-size="13" text-anchor="middle">10</text>
+    <circle cx="568" cy="939" r="10" fill="#eaf3f8" stroke="#1d5674"/><text x="568" y="944" fill="#1d5674" font-size="13" text-anchor="middle">11</text>
+    <circle cx="202" cy="1012" r="10" fill="#eaf3f8" stroke="#1d5674"/><text x="202" y="1017" fill="#1d5674" font-size="13" text-anchor="middle">12</text>
+    <circle cx="350" cy="1419" r="10" fill="#eaf3f8" stroke="#1d5674"/><text x="350" y="1424" fill="#1d5674" font-size="13" text-anchor="middle">12</text>
+    <path d="M970 987 H1008 V1155 H970" stroke="#526074" stroke-width="1.6" fill="none" marker-end="url(#arrow)"/>
+    <path d="M970 1083 H994 V1347 H970" stroke="#526074" stroke-width="1.6" fill="none" marker-end="url(#arrow)"/>
+    <path d="M970 1227 H984 V1347 H970" stroke="#526074" stroke-width="1.6" fill="none" marker-end="url(#arrow)"/>
+    <path d="M970 1299 H1032 V963 H970" stroke="#526074" stroke-width="1.6" fill="none" marker-end="url(#arrow)"/>
+    <path d="M970 1371 H1056 V939 H970" stroke="#526074" stroke-width="1.6" fill="none" marker-end="url(#arrow)"/>
+    <path d="M970 1419 H1056 V939 H970" stroke="#526074" stroke-width="1.6" fill="none" marker-end="url(#arrow)"/>
+    <text x="1000" y="981" fill="#17273b" font-size="13" text-anchor="start">&gt;</text>
+    <text x="974" y="1077" fill="#17273b" font-size="13" text-anchor="start">+∞</text>
+    <text x="968" y="1221" fill="#17273b" font-size="13" text-anchor="start">+∞</text>
+    <text x="982" y="1293" fill="#17273b" font-size="13" text-anchor="start">&lt;</text>
+    <text x="970" y="1365" fill="#17273b" font-size="13" text-anchor="start">−∞</text>
+  </g>
+</svg>

@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="1210" viewBox="0 0 1150 1210" role="img" aria-labelledby="title description">
+  <title id="title">流程图与相应的 PL/I 程序对照</title>
+  <desc id="description">左边是带 A3 至 K3 编号的流程图，含读卡、结束判断、销售额比较、计算和输出；右边是相应的 PL/I 片段和跳转箭头。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1 L9 5 L1 9" fill="none" stroke="#526074" stroke-width="1.6"/>
+    </marker>
+  </defs>
+  <rect width="1150" height="1210" rx="16" fill="white"/>
+  <g font-family="system-ui, Microsoft YaHei, PingFang SC, sans-serif">
+    <text x="84" y="35" fill="#17273b" font-size="23" text-anchor="start">流程图</text>
+    <text x="336" y="35" fill="#17273b" font-size="23" text-anchor="start">对应的 PL/I 程序</text>
+    <rect x="320" y="57" width="810" height="581" rx="12" fill="#f8fafc"/>
+    <rect x="320" y="664" width="810" height="225" rx="12" fill="#f8fafc"/>
+    <path d="M168 107 V612 M168 635 V1169 M88 380 H168 M252 533 H269 M252 682 H269" stroke="#526074" stroke-width="1.6" fill="none"/>
+    <path d="M335 82 H366" stroke="#526074" stroke-width="1.6" fill="none" marker-end="url(#arrow)"/>
+    <path d="M457 872 H344 V692 H366" stroke="#526074" stroke-width="1.6" fill="none" marker-end="url(#arrow)"/>
+    <path d="M452 732 H395" stroke="#526074" stroke-width="1.6" fill="none" marker-end="url(#arrow)"/>
+    <rect x="82" y="69" width="172" height="76" rx="3" fill="none" stroke="#526074" stroke-dasharray="6 4"/>
+    <text x="87" y="65" fill="#475569" font-size="14" text-anchor="start">A3</text>
+    <rect x="86" y="78" width="164" height="58" rx="29" fill="white" stroke="#526074" stroke-width="1.6"/>
+    <text x="168" y="112" fill="#17273b" font-size="16" text-anchor="middle">开始</text>
+    <rect x="82" y="173" width="172" height="76" rx="3" fill="none" stroke="#526074" stroke-dasharray="6 4"/>
+    <text x="87" y="169" fill="#475569" font-size="14" text-anchor="start">B3</text>
+    <rect x="86" y="182" width="164" height="58" rx="0" fill="white" stroke="#526074" stroke-width="1.6"/>
+    <text x="168" y="207" fill="#17273b" font-size="16" text-anchor="middle">定义输入和</text>
+    <text x="168" y="226" fill="#17273b" font-size="16" text-anchor="middle">输出文件</text>
+    <rect x="82" y="277" width="172" height="76" rx="3" fill="none" stroke="#526074" stroke-dasharray="6 4"/>
+    <text x="87" y="273" fill="#475569" font-size="14" text-anchor="start">C3</text>
+    <rect x="86" y="286" width="164" height="58" rx="0" fill="white" stroke="#526074" stroke-width="1.6"/>
+    <text x="168" y="320" fill="#17273b" font-size="16" text-anchor="middle">打开文件</text>
+    <rect x="82" y="381" width="172" height="76" rx="3" fill="none" stroke="#526074" stroke-dasharray="6 4"/>
+    <text x="87" y="377" fill="#475569" font-size="14" text-anchor="start">D3</text>
+    <path d="M104 390 H250 L232 448 H86 Z" fill="white" stroke="#526074" stroke-width="1.6"/>
+    <text x="168" y="424" fill="#17273b" font-size="16" text-anchor="middle">读一张卡片</text>
+    <rect x="82" y="495" width="172" height="76" rx="3" fill="none" stroke="#526074" stroke-dasharray="6 4"/>
+    <text x="87" y="491" fill="#475569" font-size="14" text-anchor="start">E3</text>
+    <path d="M84 533 L168 499 L252 533 L168 567 Z" fill="white" stroke="#526074" stroke-width="1.6"/>
+    <text x="168" y="529" fill="#17273b" font-size="16" text-anchor="middle">最后一张</text>
+    <text x="168" y="548" fill="#17273b" font-size="16" text-anchor="middle">卡片（/*）？</text>
+    <rect x="82" y="644" width="172" height="76" rx="3" fill="none" stroke="#526074" stroke-dasharray="6 4"/>
+    <text x="87" y="640" fill="#475569" font-size="14" text-anchor="start">F3</text>
+    <path d="M84 682 L168 648 L252 682 L168 716 Z" fill="white" stroke="#526074" stroke-width="1.6"/>
+    <text x="168" y="678" fill="#17273b" font-size="16" text-anchor="middle">销售额和</text>
+    <text x="168" y="697" fill="#17273b" font-size="16" text-anchor="middle">1000.00 比较</text>
+    <rect x="82" y="768" width="172" height="76" rx="3" fill="none" stroke="#526074" stroke-dasharray="6 4"/>
+    <text x="87" y="764" fill="#475569" font-size="14" text-anchor="start">G3</text>
+    <rect x="86" y="777" width="164" height="58" rx="0" fill="white" stroke="#526074" stroke-width="1.6"/>
+    <text x="168" y="802" fill="#17273b" font-size="16" text-anchor="middle">销售员、姓名、</text>
+    <text x="168" y="821" fill="#17273b" font-size="16" text-anchor="middle">本期销售额填入输出</text>
+    <rect x="82" y="872" width="172" height="76" rx="3" fill="none" stroke="#526074" stroke-dasharray="6 4"/>
+    <text x="87" y="868" fill="#475569" font-size="14" text-anchor="start">H3</text>
+    <rect x="86" y="881" width="164" height="58" rx="0" fill="white" stroke="#526074" stroke-width="1.6"/>
+    <text x="168" y="915" fill="#17273b" font-size="16" text-anchor="middle">比例设为 0.05</text>
+    <rect x="82" y="976" width="172" height="76" rx="3" fill="none" stroke="#526074" stroke-dasharray="6 4"/>
+    <text x="87" y="972" fill="#475569" font-size="14" text-anchor="start">J3</text>
+    <rect x="86" y="985" width="164" height="58" rx="0" fill="white" stroke="#526074" stroke-width="1.6"/>
+    <text x="168" y="1010" fill="#17273b" font-size="16" text-anchor="middle">本期销售额</text>
+    <text x="168" y="1029" fill="#17273b" font-size="16" text-anchor="middle">乘以 0.05</text>
+    <rect x="82" y="1080" width="172" height="76" rx="3" fill="none" stroke="#526074" stroke-dasharray="6 4"/>
+    <text x="87" y="1076" fill="#475569" font-size="14" text-anchor="start">K3</text>
+    <path d="M104 1089 H250 L232 1147 H86 Z" fill="white" stroke="#526074" stroke-width="1.6"/>
+    <text x="168" y="1123" fill="#17273b" font-size="16" text-anchor="middle">写出一行</text>
+    <circle cx="68" cy="380" r="17" fill="#eaf3f8" stroke="#526074"/>
+    <text x="68" y="385" fill="#17273b" font-size="13" text-anchor="middle">D3</text>
+    <circle cx="286" cy="533" r="17" fill="#eaf3f8" stroke="#526074"/>
+    <text x="286" y="538" fill="#17273b" font-size="13" text-anchor="middle">A-5</text>
+    <circle cx="286" cy="682" r="17" fill="#eaf3f8" stroke="#526074"/>
+    <text x="286" y="687" fill="#17273b" font-size="13" text-anchor="middle">A4</text>
+    <circle cx="168" cy="1169" r="17" fill="#eaf3f8" stroke="#526074"/>
+    <text x="168" y="1174" fill="#17273b" font-size="13" text-anchor="middle">D3</text>
+    <text x="15" y="353" fill="#17273b" font-size="13" text-anchor="start">来自 K-3、D-4</text>
+    <text x="256" y="521" fill="#17273b" font-size="13" text-anchor="start">是</text>
+    <text x="175" y="589" fill="#17273b" font-size="13" text-anchor="start">否</text>
+    <text x="256" y="654" fill="#17273b" font-size="13" text-anchor="start">小于 1000.00</text>
+    <text x="175" y="732" fill="#17273b" font-size="13" text-anchor="start">大于或等于</text>
+    <text x="175" y="749" fill="#17273b" font-size="13" text-anchor="start">1000.00</text>
+    <text x="372" y="87" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">PGM4: PROCEDURE OPTIONS (MAIN);</text>
+    <text x="372" y="119" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">                 DECLARE SALEFL FILE</text>
+    <text x="372" y="135" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">                 RECORD</text>
+    <text x="372" y="151" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">                 INPUT</text>
+    <text x="372" y="167" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">                 ENVIRONMENT (F(80) MEDIUM (SYSIPT,2501));</text>
+    <text x="372" y="183" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">        DECLARE PRINT4 FILE</text>
+    <text x="372" y="199" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">                 RECORD</text>
+    <text x="372" y="215" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">                 OUTPUT</text>
+    <text x="372" y="231" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">                 ENVIRONMENT (F(132) MEDIUM (SYSLST,1403) CTLASA);</text>
+    <text x="372" y="247" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">        DECLARE 01 SALESCARD,</text>
+    <text x="372" y="263" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">                 03 BLANK1              CHARACTER (9),</text>
+    <text x="372" y="279" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">                 03 SALESNUM            PICTURE &#x27;9999&#x27;,</text>
+    <text x="372" y="295" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">                 03 NAME                CHARACTER (25),</text>
+    <text x="372" y="311" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">                 03 BLANK2              CHARACTER (7),</text>
+    <text x="372" y="327" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">                 03 CURRENT_SALES       PICTURE &#x27;9999V99&#x27;,</text>
+    <text x="372" y="343" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">                 03 BLANK3              CHARACTER (29);</text>
+    <text x="372" y="359" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">        DECLARE 01 SALESLIST,</text>
+    <text x="372" y="375" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">                 03 CONTROL             CHARACTER (1) INITIAL (&#x27; &#x27;),</text>
+    <text x="372" y="391" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">                 03 SALESNUM_OUT        PICTURE &#x27;ZZZ9&#x27;,</text>
+    <text x="372" y="407" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">                 03 FILLER1             CHARACTER (5) INITIAL (&#x27; &#x27;),</text>
+    <text x="372" y="423" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">                 03 NAME_OUT            CHARACTER (25),</text>
+    <text x="372" y="439" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">                 03 FILLER2             CHARACTER (5) INITIAL (&#x27; &#x27;),</text>
+    <text x="372" y="455" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">                 03 CURRENT_OUT         PICTURE &#x27;Z,ZZZV.99&#x27;,</text>
+    <text x="372" y="471" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">                 03 FILLER3             CHARACTER (5) INITIAL (&#x27; &#x27;),</text>
+    <text x="372" y="487" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">                 03 PERCENT             PICTURE &#x27;Z9&#x27;,</text>
+    <text x="372" y="503" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">                 03 SIGN                CHARACTER (1) INITIAL (&#x27;%&#x27;),</text>
+    <text x="372" y="519" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">                 03 FILLER4             CHARACTER (5) INITIAL (&#x27; &#x27;),</text>
+    <text x="372" y="535" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">                 03 COMMISSION          PICTURE &#x27;Z,ZZZV.99&#x27;,</text>
+    <text x="372" y="551" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">                 03 FILLER5             CHARACTER (63) INITIAL (&#x27; &#x27;);</text>
+    <text x="372" y="583" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">        OPEN FILE (SALEFL),FILE (PRINT4);</text>
+    <text x="372" y="599" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">                 ON ENDFILE (SALEFL) GO TO ENDOFJOB;</text>
+    <text x="372" y="697" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">READ_CARD:</text>
+    <text x="372" y="717" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">         READ FILE (SALEFL) INTO (SALESCARD);</text>
+    <text x="372" y="737" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">         IF CURRENT_SALES &lt; 1000.00 THEN GO TO UNDER_QUOTA</text>
+    <text x="372" y="757" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">         SALESNUM_OUT=SALESNUM;</text>
+    <text x="372" y="777" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">         NAME_OUT=NAME;</text>
+    <text x="372" y="797" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">         CURRENT_OUT=CURRENT_SALES;</text>
+    <text x="372" y="817" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">         PERCENT=5;</text>
+    <text x="372" y="837" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">         COMMISSION=CURRENT_SALES*.05;</text>
+    <text x="372" y="857" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">         WRITE FILE (PRINT4) FROM (SALESLIST);</text>
+    <text x="372" y="877" fill="#17273b" font-size="16" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">         GO TO READ_CARD;</text>
+  </g>
+</svg>

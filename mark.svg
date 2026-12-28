@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">人月神话项目标记</title>
+  <desc id="desc">两个交错的圆环和一条穿过它们的线</desc>
+  <rect width="64" height="64" rx="14" fill="#1d6870"/>
+  <circle cx="26" cy="32" r="15" fill="none" stroke="#f5f1e8" stroke-width="3"/>
+  <circle cx="38" cy="32" r="15" fill="none" stroke="#d9a441" stroke-width="3"/>
+  <path d="M12 44 52 20" fill="none" stroke="#b44e2b" stroke-width="3"/>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="326" viewBox="0 0 660 326" role="img" aria-labelledby="title description">
+  <title id="title">仅第一段被低估</title>
+  <desc id="description">横轴是时间，纵轴是人数。剩余 9 人月。维持 3 人，延迟 1 个月。</desc>
+  <rect width="660" height="326" rx="16" fill="white"/>
+  <g font-family="system-ui, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+  <text x="64" y="38" font-size="20" fill="#17273b" text-anchor="start" font-weight="600">人数（人）</text>
+  <text x="634" y="306" font-size="20" fill="#17273b" text-anchor="end" font-weight="600">时间（月）</text>
+  <path d="M64 221 H608" fill="none" stroke="#dae2e9" stroke-width="1" stroke-linecap="round"/>
+  <text x="52" y="227" font-size="18" fill="#475569" text-anchor="end" font-weight="400">1</text>
+  <path d="M64 187 H608" fill="none" stroke="#dae2e9" stroke-width="1" stroke-linecap="round"/>
+  <text x="52" y="193" font-size="18" fill="#475569" text-anchor="end" font-weight="400">2</text>
+  <path d="M64 153 H608" fill="none" stroke="#dae2e9" stroke-width="1" stroke-linecap="round"/>
+  <text x="52" y="159" font-size="18" fill="#475569" text-anchor="end" font-weight="400">3</text>
+  <path d="M64 119 H608" fill="none" stroke="#dae2e9" stroke-width="1" stroke-linecap="round"/>
+  <text x="52" y="125" font-size="18" fill="#475569" text-anchor="end" font-weight="400">4</text>
+  <path d="M64 85 H608" fill="none" stroke="#dae2e9" stroke-width="1" stroke-linecap="round"/>
+  <text x="52" y="91" font-size="18" fill="#475569" text-anchor="end" font-weight="400">5</text>
+  <path d="M336 77 V255" fill="none" stroke="#94431e" stroke-width="1.75" stroke-linecap="round" stroke-dasharray="5 6"/>
+  <text x="336" y="65" font-size="17" fill="#94431e" text-anchor="middle" font-weight="400">原定交付</text>
+  <path d="M64 77 V255 H608" fill="none" stroke="#526074" stroke-width="2" stroke-linecap="round"/>
+  <path d="M64 255 V261" fill="none" stroke="#526074" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="64" y="282" font-size="18" fill="#475569" text-anchor="middle" font-weight="400">0</text>
+  <path d="M132 255 V261" fill="none" stroke="#526074" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="132" y="282" font-size="18" fill="#475569" text-anchor="middle" font-weight="400">1</text>
+  <path d="M200 255 V261" fill="none" stroke="#526074" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="200" y="282" font-size="18" fill="#475569" text-anchor="middle" font-weight="400">2</text>
+  <path d="M268 255 V261" fill="none" stroke="#526074" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="268" y="282" font-size="18" fill="#475569" text-anchor="middle" font-weight="400">3</text>
+  <path d="M336 255 V261" fill="none" stroke="#526074" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="336" y="282" font-size="18" fill="#475569" text-anchor="middle" font-weight="400">4</text>
+  <path d="M404 255 V261" fill="none" stroke="#526074" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="404" y="282" font-size="18" fill="#475569" text-anchor="middle" font-weight="400">5</text>
+  <path d="M472 255 V261" fill="none" stroke="#526074" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="472" y="282" font-size="18" fill="#475569" text-anchor="middle" font-weight="400">6</text>
+  <path d="M540 255 V261" fill="none" stroke="#526074" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="540" y="282" font-size="18" fill="#475569" text-anchor="middle" font-weight="400">7</text>
+  <path d="M608 255 V261" fill="none" stroke="#526074" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="608" y="282" font-size="18" fill="#475569" text-anchor="middle" font-weight="400">8</text>
+  <rect x="64" y="145" width="136" height="16" rx="2" fill="#e3eff6" stroke="#1d5674" stroke-width="2"/>
+  <text x="82" y="190" font-size="17" fill="#1d5674" text-anchor="start" font-weight="400">已用 2 个月</text>
+  <path d="M200 153 H404" fill="none" stroke="#1d5674" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="200" cy="153" r="4.5" fill="#1d5674"/>
+  <text x="200" y="181" font-size="19" fill="#1d5674" text-anchor="middle" font-weight="700">A</text>
+  <circle cx="268" cy="153" r="4.5" fill="#1d5674"/>
+  <text x="268" y="181" font-size="19" fill="#1d5674" text-anchor="middle" font-weight="700">B</text>
+  <circle cx="336" cy="153" r="4.5" fill="#1d5674"/>
+  <text x="336" y="181" font-size="19" fill="#1d5674" text-anchor="middle" font-weight="700">C</text>
+  <circle cx="404" cy="153" r="4.5" fill="#1d5674"/>
+  <text x="404" y="181" font-size="19" fill="#1d5674" text-anchor="middle" font-weight="700">D</text>
+  <text x="369" y="212" font-size="21" fill="#17273b" text-anchor="start" font-weight="650">剩余 9 人月</text>
+  <text x="369" y="237" font-size="18" fill="#475569" text-anchor="start" font-weight="400">维持 3 人，延迟 1 个月</text>
+  </g>
+</svg>
