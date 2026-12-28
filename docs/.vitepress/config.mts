@@ -35,6 +35,12 @@ export default defineConfig({
   lastUpdated: true,
   // GitHub Pages serves the generated .html files directly.
   cleanUrls: false,
+  vite: {
+    build: {
+      // Keep SVG filenames available so the theme can swap light/dark figures.
+      assetsInlineLimit: 0,
+    },
+  },
   head: [
     ['link', { rel: 'icon', href: '/The-Mythical-Man-Month-zh/mark.svg' }],
   ],

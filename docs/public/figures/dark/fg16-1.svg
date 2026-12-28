@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="328" viewBox="0 0 660 328" role="img" aria-labelledby="title description">
+  <title id="title">哪些产品让人兴奋？</title>
+  <desc id="description">左栏是 Unix、APL、Pascal、Modula、Smalltalk、Fortran。右栏是 Cobol、PL/I、Algol、MVS/370、MS-DOS。</desc>
+  <rect width="660" height="328" rx="16" fill="#1a3339"/>
+  <rect x="40" y="24" width="276" height="280" rx="14" fill="#25434a" stroke="#3f5a60"/>
+  <rect x="344" y="24" width="276" height="280" rx="14" fill="#1a3339" stroke="#3f5a60"/>
+  <g font-family="system-ui, Microsoft YaHei, PingFang SC, sans-serif" font-size="21" fill="#edf4ef">
+    <text x="68" y="65" font-size="24" font-weight="700" fill="#8ccbc2">是</text>
+    <text x="372" y="65" font-size="24" font-weight="700" fill="#b4c5c0">否</text>
+    <text x="68" y="109">Unix<tspan x="68" dy="34">APL</tspan><tspan x="68" dy="34">Pascal</tspan><tspan x="68" dy="34">Modula</tspan><tspan x="68" dy="34">Smalltalk</tspan><tspan x="68" dy="34">Fortran</tspan></text>
+    <text x="372" y="109">Cobol<tspan x="372" dy="34">PL/I</tspan><tspan x="372" dy="34">Algol</tspan><tspan x="372" dy="34">MVS/370</tspan><tspan x="372" dy="34">MS-DOS</tspan></text>
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="340" viewBox="0 0 660 340" role="img" aria-labelledby="title description">
+  <title id="title">目标机机时用量的增长</title>
+  <desc id="description">横轴标出 1965 年 1 月和 1966 年初，纵轴是 Model 40 每月使用的小时数，没有数值刻度。曲线先缓升，随后陡增，最后趋平。</desc>
+  <rect width="660" height="340" rx="16" fill="#1a3339"/>
+  <g font-family="system-ui, Microsoft YaHei, PingFang SC, sans-serif" fill="#edf4ef">
+    <path d="M80 54 V285 H620 M80 285 v-6 M107 285 v-6 M134 285 v-6 M161 285 v-6 M188 285 v-6 M215 285 v-6 M242 285 v-6 M269 285 v-13 M296 285 v-6 M323 285 v-6 M350 285 v-6 M377 285 v-6 M404 285 v-6 M431 285 v-6 M458 285 v-6 M485 285 v-6 M512 285 v-6 M539 285 v-6 M566 285 v-6 M593 285 v-13 M620 285 v-6" fill="none" stroke="#91aaa5" stroke-width="1.5"/>
+    <path d="M80 271 C143 270 235 263 282 258 C327 253 325 208 348 163 C375 114 484 102 620 102" fill="none" stroke="#8ccbc2" stroke-width="3.5" stroke-linecap="round"/>
+    <text x="80" y="34" font-size="20" font-weight="600">Model 40 每月机时（小时）</text>
+    <g fill="#b4c5c0" font-size="17" text-anchor="middle">
+      <text x="269" y="315">1965 年 1 月</text>
+      <text x="593" y="315">1966 年初</text>
+    </g>
+  </g>
+</svg>

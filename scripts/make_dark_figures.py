@@ -6,6 +6,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE_DIR = ROOT / "docs" / "figures"
 TARGET_DIR = SOURCE_DIR / "dark"
+PUBLIC_TARGET_DIR = ROOT / "docs" / "public" / "figures" / "dark"
 
 # The light figures use the shared palette from AGENTS.md. Keep the same
 # visual hierarchy while raising contrast against the deep green page canvas.
@@ -40,11 +41,15 @@ def darken(svg: str) -> str:
 
 
 def main() -> None:
-    TARGET_DIR.mkdir(parents=True, exist_ok=True)
+    for target_dir in (TARGET_DIR, PUBLIC_TARGET_DIR):
+        target_dir.mkdir(parents=True, exist_ok=True)
+
     for source in sorted(SOURCE_DIR.glob("*.svg")):
-        target = TARGET_DIR / source.name
-        target.write_text(darken(source.read_text(encoding="utf-8")), encoding="utf-8")
-        print(target.relative_to(ROOT))
+        dark_svg = darken(source.read_text(encoding="utf-8"))
+        for target_dir in (TARGET_DIR, PUBLIC_TARGET_DIR):
+            target = target_dir / source.name
+            target.write_text(dark_svg, encoding="utf-8")
+            print(target.relative_to(ROOT))
 
 
 if __name__ == "__main__":
