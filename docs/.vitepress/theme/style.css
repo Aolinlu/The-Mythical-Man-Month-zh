@@ -156,7 +156,7 @@ html {
 
 .vp-doc {
   color: var(--ink);
-  font-family: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', 'STSong', serif;
+  font-family: 'Noto Sans SC', 'Source Han Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
   font-size: 18px;
   line-height: 1.95;
 }
@@ -205,6 +205,7 @@ html {
   border-left: 3px solid var(--rust);
   background: color-mix(in srgb, var(--paper-deep) 72%, transparent);
   color: var(--ink-soft);
+  font-family: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', 'STSong', serif;
   padding: 0.55rem 1.1rem;
 }
 
