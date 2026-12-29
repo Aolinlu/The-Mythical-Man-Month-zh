@@ -7,7 +7,7 @@ const chapters = [
   { text: '第 4 章 贵族专制、民主政治和系统设计', link: '/ch4' },
   { text: '第 5 章 画蛇添足', link: '/ch5' },
   { text: '第 6 章 贯彻执行', link: '/ch6' },
-  { text: '第 7 章 为什么巴比伦塔会失败？', link: '/ch7' },
+  { text: '第 7 章 为什么巴别塔会失败？', link: '/ch7' },
   { text: '第 8 章 胸有成竹', link: '/ch8' },
   { text: '第 9 章 削足适履', link: '/ch9' },
   { text: '第 10 章 提纲挈领', link: '/ch10' },
