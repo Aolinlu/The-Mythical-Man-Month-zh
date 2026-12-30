@@ -87,16 +87,23 @@ def draw_effort():
              (484, 202), (491, 180))
     elements = axes([str(i) for i in range(0, 701, 100)],
                     [f'{i:,}' for i in range(0, 8001, 1000)], '工作量（人月）')
-    elements.extend((path(trace(box, ((197, 527), (500, 381))), MUTED, 2, '10 6'),
-                     path(trace(box, trend), BLUE, 3)))
+    linear_style = (MUTED, 2, '10 6')
+    trend_style = (BLUE, 3)
+    elements.extend((path(trace(box, ((197, 527), (500, 381))), *linear_style),
+                     path(trace(box, trend), *trend_style)))
     elements.extend(dot(*project(box, *point), INK) for point in samples)
     arrow_x, arrow_y = project(box, 491, 225)
     elements.extend((path(f'M{arrow_x} {arrow_y + 13} v-13 m-4 4 l4 -4 l4 4', RUST, 1.6),
                      text(565, 76, '尚未完成', anchor='end', color=RUST),
                      text(636, 445, '机器指令（千条）', anchor='end', weight=600)))
+    elements.extend((path('M83 479 H115', *trend_style), text(124, 485, '实测趋势（1.5 次方）'),
+                     path('M292 479 H324', *linear_style), text(333, 485, '线性估算（生产率不变）'),
+                     dot(530, 479, INK), text(540, 485, '各项目实测值')))
     save(1, '程序规模与编程工作量的关系',
-         '横轴是机器指令条数，纵轴是工作量（人月）。实线越往右越陡，虚线近似直线，箭头标记未完成的项目。',
-         elements, 466)
+         '横轴是机器指令数（千条），纵轴是工作量（人月）。每个散点代表一个项目。'
+         '实线表示实测趋势：工作量按指令条数的 1.5 次方增长。虚线表示假设生产率不变，工作量与指令条数成正比。'
+         '右上方的箭头标出一个尚未完成的项目。',
+         elements, 505)
 
 
 def draw_summary():

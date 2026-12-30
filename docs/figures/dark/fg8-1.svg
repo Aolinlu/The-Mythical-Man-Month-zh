@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="672" height="466" viewBox="0 0 672 466" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="672" height="505" viewBox="0 0 672 505" role="img" aria-labelledby="title description">
   <title id="title">程序规模与编程工作量的关系</title>
-  <desc id="description">横轴是机器指令条数，纵轴是工作量（人月）。实线越往右越陡，虚线近似直线，箭头标记未完成的项目。</desc>
-  <rect width="672" height="466" rx="16" fill="#1a3339"/>
+  <desc id="description">横轴是机器指令数（千条），纵轴是工作量（人月）。每个散点代表一个项目。实线表示实测趋势：工作量按指令条数的 1.5 次方增长。虚线表示假设生产率不变，工作量与指令条数成正比。右上方的箭头标出一个尚未完成的项目。</desc>
+  <rect width="672" height="505" rx="16" fill="#1a3339"/>
   <g font-family="system-ui, Microsoft YaHei, PingFang SC, sans-serif">
     <text x="82" y="32" text-anchor="start" font-size="16" fill="#edf4ef" font-weight="600">工作量（人月）</text>
     <path d="M82 392.0 H636" fill="none" stroke="#2b464c" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
@@ -54,5 +54,11 @@
     <path d="M619.5 111.7 v-13 m-4 4 l4 -4 l4 4" fill="none" stroke="#f09870" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
     <text x="565" y="76" text-anchor="end" font-size="16" fill="#f09870" font-weight="400">尚未完成</text>
     <text x="636" y="445" text-anchor="end" font-size="16" fill="#edf4ef" font-weight="600">机器指令（千条）</text>
+    <path d="M83 479 H115" fill="none" stroke="#8ccbc2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="124" y="485" text-anchor="start" font-size="16" fill="#edf4ef" font-weight="400">实测趋势（1.5 次方）</text>
+    <path d="M292 479 H324" fill="none" stroke="#b4c5c0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 6"/>
+    <text x="333" y="485" text-anchor="start" font-size="16" fill="#edf4ef" font-weight="400">线性估算（生产率不变）</text>
+    <circle cx="530" cy="479" r="3.6" fill="#edf4ef"/>
+    <text x="540" y="485" text-anchor="start" font-size="16" fill="#edf4ef" font-weight="400">各项目实测值</text>
   </g>
 </svg>
